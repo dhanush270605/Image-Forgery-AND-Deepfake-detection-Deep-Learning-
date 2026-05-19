@@ -1,0 +1,6 @@
+=========================================
+🔍 DEEPFAKE DETECTOR FINAL DEMO SYSTEM 🔍
+=========================================
+Image: deepfake_sample.jpg 		→ Deepfake Detected (Conf: 52.7%)
+Image: forgery_sample.jpg 		→ Deepfake Detected (Conf: 41.0%)
+=========================================
